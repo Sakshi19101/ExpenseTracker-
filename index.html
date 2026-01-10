@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Expense Tracker & Budget Analyzer</h2>
+
+    <!-- Top section -->
+    <div class="top-section">
+
+        <!-- Form -->
+        <div class="form-box">
+            <input type="text" id="title" placeholder="Expense Title">
+            <input type="number" id="amount" placeholder="Amount ₹">
+
+            <select id="category">
+                <option value="">Category</option>
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Shopping</option>
+                <option>Rent</option>
+                <option>Other</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <button onclick="addExpense()">Add Expense</button>
+        </div>
+
+        <!-- Circle Summary -->
+        <div class="circle-card">
+            <div class="circle">
+                <div class="circle-inner">
+                    <span>₹ <b id="total">0</b></span>
+                    <small>Total Spent</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Table -->
+    <h3>Recent Transactions</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="expenseList"></tbody>
+    </table>
+
+</div>
+<footer class="footer">
+    Made by <span>Sakshi</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
